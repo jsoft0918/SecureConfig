@@ -437,6 +437,9 @@ Ideas and bug reports are welcome in [Issues](https://github.com/jsoft0918/Secur
 
 ## 💖 Support the project
 
+[![GitHub Sponsors](https://img.shields.io/github/sponsors/jsoft0918?logo=githubsponsors&logoColor=white&label=Sponsors&color=EA4AAA)](https://github.com/sponsors/jsoft0918)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/jsoft0918e)
+
 This is **my first open-source project**. 🎉
 
 I built it for my own work and I'm sharing it in the hope that it helps others with the same problem.
@@ -445,9 +448,12 @@ It's **MIT licensed** — free to use in commercial and company projects.
 If it helped you remove passwords from your source code, or saved you a late-night redeploy 🙂
 
 - ⭐ **Star the repository** — it helps more than you'd think
-- 💖 **Sponsor** — once GitHub Sponsors is enabled, a "Sponsor" button will appear at the top of this repository
+- 💖 **[Sponsor on GitHub](https://github.com/sponsors/jsoft0918)** — a one-time sponsorship, or use the **Sponsor** button at the top of this repository
+- ☕ **[Buy me a coffee](https://buymeacoffee.com/jsoft0918e)** — a one-off thank you, no subscription
 - 📣 **Share it** with other developers — especially .NET teams in government, finance, and manufacturing working on closed networks
 - 🏢 **Tell us how you use it** by opening an [issue](https://github.com/jsoft0918/SecureConfig/issues) — we would love to feature adopters here
+
+No strings attached either way — it is simply a thank you, and it is much appreciated. 🙏
 
 ---
 

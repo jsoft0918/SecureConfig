@@ -448,12 +448,12 @@ It's **MIT licensed** — free to use in commercial and company projects.
 If it helped you remove passwords from your source code, or saved you a late-night redeploy 🙂
 
 - ⭐ **Star the repository** — it helps more than you'd think
-- 💖 **[Sponsor on GitHub](https://github.com/sponsors/jsoft0918)** — monthly or one-time, or use the **Sponsor** button at the top of this repository
+- 💖 **[Sponsor on GitHub](https://github.com/sponsors/jsoft0918)** — a one-time sponsorship, or use the **Sponsor** button at the top of this repository
 - ☕ **[Buy me a coffee](https://buymeacoffee.com/jsoft0918e)** — a one-off thank you, no subscription
 - 📣 **Share it** with other developers — especially .NET teams in government, finance, and manufacturing working on closed networks
 - 🏢 **Tell us how you use it** by opening an [issue](https://github.com/jsoft0918/SecureConfig/issues) — we would love to feature adopters here
 
-Sponsorship goes straight back into the roadmap above: the `Microsoft.Extensions.Configuration` provider, the command-line tool, and keeping up with new .NET releases.
+No strings attached either way — it is simply a thank you, and it is much appreciated. 🙏
 
 ---
 
